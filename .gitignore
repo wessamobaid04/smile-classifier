@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+celeba_dataset/
+saved_models/
+uploaded_*
+results/prediction_results.png
+results/image_transformations.png
+results/augmentation_examples.png
+results/color_histograms.png
